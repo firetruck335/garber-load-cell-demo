@@ -1,5 +1,5 @@
 {
-  "version": "demo-sourced-2",
+  "version": "research-starter-3",
   "models": [
     {
       "manufacturer": "Rice Lake",
@@ -652,6 +652,566 @@
       "ratedOutputMvV": 1.94,
       "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A12750847-7fe2-4994-a6bb-5f932700d58f/HLCF2-Data-Sheet-B05336.pdf",
       "source": "HBK HLC F2 datasheet; variant and capacity must be confirmed",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BSH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBS",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSQ",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BMF200",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSL",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSL-KH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSLS",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSL-SA",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSL-TJ",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBSL-XS",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "PTCT",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "PTFT",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "PTSD",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "PTSH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "PTST",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "PWCD",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TPB",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBST",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "DBST-HK",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBTL-ESH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SB",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBS",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBZ",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBSB",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBS-ESH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBSK",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBST",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBSZ",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "SBT",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TA",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TSB",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BAB",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BAB-MT",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BAC",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BSA",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BSS",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BSSD",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "BSS-ESH",
+      "type": "electronic",
+      "sourceUrl": "https://transcell.com/downloads/loadcells/",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Minebea Intec",
+      "model": "PR 6201",
+      "type": "electronic",
+      "sourceUrl": "https://www.minebea-intec.com/th/load-cells/vessel-and-silo-weighing-500-kg-520-t/compression-load-cell-pr-6201",
+      "source": "Manufacturer catalog/model listing; exact variant specifications pending",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Minebea Intec",
+      "model": "PR 6211",
+      "type": "electronic",
+      "sourceUrl": "https://www.minebea-intec.com/uk/load-cells/vessel-and-silo-weighing-30-kg-10-t/pr-6211",
+      "source": "Manufacturer product page; model identification only",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-300LBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-600LBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-1.2KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-2.4KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-6KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-12KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-24KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TC414-30KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        367,
+        407
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TC414-Series-Datasheet.pdf",
+      "source": "Transcell TC414 series datasheet",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TCM325-2KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        440
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TCM-series-DATA-sheet.pdf",
+      "source": "Transcell TCM series datasheet; rated output varies by variant",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TCM325-3KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        440
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TCM-series-DATA-sheet.pdf",
+      "source": "Transcell TCM series datasheet; rated output varies by variant",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TCM350-4KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        440
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TCM-series-DATA-sheet.pdf",
+      "source": "Transcell TCM series datasheet; rated output varies by variant",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TCM350-5KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        440
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TCM-series-DATA-sheet.pdf",
+      "source": "Transcell TCM series datasheet; rated output varies by variant",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TCM375-7.5KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        440
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TCM-series-DATA-sheet.pdf",
+      "source": "Transcell TCM series datasheet; rated output varies by variant",
+      "approval": "source checked; Garber review pending"
+    },
+    {
+      "manufacturer": "Transcell Technology",
+      "model": "TCM375-10KLBF",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        440
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "sourceUrl": "https://transcell.com/wp-content/uploads/TCM-series-DATA-sheet.pdf",
+      "source": "Transcell TCM series datasheet; rated output varies by variant",
       "approval": "source checked; Garber review pending"
     }
   ]
