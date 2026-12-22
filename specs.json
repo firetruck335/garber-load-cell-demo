@@ -1,5 +1,5 @@
 {
-  "version": "demo-starter-1",
+  "version": "demo-sourced-2",
   "models": [
     {
       "manufacturer": "Rice Lake",
@@ -15,7 +15,8 @@
       ],
       "ratedOutputMvV": 3,
       "source": "Rice Lake starter reference; original datasheet/revision must be verified",
-      "approval": "pending Garber review"
+      "approval": "pending Garber review",
+      "sourceUrl": "https://www.ricelake.com/products/rice-lake-rl20000i-alloy-steel-s-beam-load-cell?print=true"
     },
     {
       "manufacturer": "Rice Lake",
@@ -31,7 +32,8 @@
       ],
       "ratedOutputMvV": 3,
       "source": "Rice Lake starter reference; original datasheet/revision must be verified",
-      "approval": "pending Garber review"
+      "approval": "pending Garber review",
+      "sourceUrl": "https://cms-prod.ricelake.com/media/anogdgv1/2027_rl20000ss.pdf"
     },
     {
       "manufacturer": "Rice Lake",
@@ -88,6 +90,569 @@
       "gapInRange": null,
       "source": "Model identification only; deck-down gap limits not verified",
       "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC1",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC2",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC3",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC4",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC6",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC7",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "PC81",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "RC1",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "RC3",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "RC3D",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SB2",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SB4",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SB5",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SB6",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SB8",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SB9",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "SLB",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "ZLB",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Flintec",
+      "model": "ZLS",
+      "type": "electronic",
+      "sourceUrl": "https://www.flintec.com/uae/weight-sensors/load-cells/ultra-precision",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1000",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1100",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1101",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1200",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1201",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1208",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1331",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1500",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1600",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1601",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1606",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1700",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "1800",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "2400",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "3200",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Interface",
+      "model": "3201",
+      "type": "electronic",
+      "sourceUrl": "https://www.interfaceforce.com/wp-content/uploads/Summary-Catalog.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563FSAS",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563RS",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563SH",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563SHBB",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563WS",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563WS30",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563YA",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563YH-23",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563YS",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563YS30",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563YH",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "ANYLOAD",
+      "model": "563YHFK",
+      "type": "electronic",
+      "sourceUrl": "https://www.anyload.com/wp-content/uploads/2026/01/Anyload-Catalogue-2026.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW2C",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW2D",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW4M-OP",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW6C",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW6D",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW10A",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW12C",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW15AH",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW15B",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW16A",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "PW22",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "SP4M",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "SP8",
+      "type": "electronic",
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A15fcf957-9e8c-4f44-b93b-adcccaa0339f/LCMC-Data-Sheet-B06138.pdf",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Cardinal Scale",
+      "model": "DC-50K",
+      "type": "electronic",
+      "sourceUrl": "https://cardinalscale.com/category/load-cells",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Cardinal Scale",
+      "model": "DC-100K",
+      "type": "electronic",
+      "sourceUrl": "https://cardinalscale.com/category/load-cells",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Cardinal Scale",
+      "model": "CHB-500KG",
+      "type": "electronic",
+      "sourceUrl": "http://cardinalscale.com/product/product-overview/Load-Cells/Single-Point-Medium-Capacity",
+      "source": "Cardinal CHB manufacturer specifications; output 2 mV/V \u00b110%; verify exact variant",
+      "approval": "source checked; Garber review pending",
+      "inputOhmRange": [
+        408.5,
+        451.5
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 2
+    },
+    {
+      "manufacturer": "Cardinal Scale",
+      "model": "CHB-1000KG",
+      "type": "electronic",
+      "sourceUrl": "http://cardinalscale.com/product/product-overview/Load-Cells/Single-Point-Medium-Capacity",
+      "source": "Cardinal CHB manufacturer specifications; output 2 mV/V \u00b110%; verify exact variant",
+      "approval": "source checked; Garber review pending",
+      "inputOhmRange": [
+        408.5,
+        451.5
+      ],
+      "outputOhmRange": [
+        345,
+        355
+      ],
+      "ratedOutputMvV": 2
+    },
+    {
+      "manufacturer": "Cardinal Scale",
+      "model": "SCA Series",
+      "type": "electronic",
+      "sourceUrl": "https://cardinalscale.com/category/load-cells",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "Cardinal Scale",
+      "model": "CBC Series",
+      "type": "electronic",
+      "sourceUrl": "https://cardinalscale.com/category/load-cells",
+      "source": "Manufacturer catalog identifies model/family; exact electrical tolerances require variant-specific datasheet",
+      "approval": "model identified; specifications pending"
+    },
+    {
+      "manufacturer": "HBM / HBK",
+      "model": "HLC F2 C3 (family; verify capacity)",
+      "type": "electronic",
+      "inputOhmRange": [
+        350,
+        480
+      ],
+      "outputOhmRange": [
+        348,
+        352
+      ],
+      "ratedOutputMvV": 1.94,
+      "sourceUrl": "https://assets.hbkworld.com/adobe/assets/deliver/urn%253Aaaid%253Aaem%253A12750847-7fe2-4994-a6bb-5f932700d58f/HLCF2-Data-Sheet-B05336.pdf",
+      "source": "HBK HLC F2 datasheet; variant and capacity must be confirmed",
+      "approval": "source checked; Garber review pending"
     }
   ]
 }
