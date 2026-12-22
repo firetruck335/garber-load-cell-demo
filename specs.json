@@ -1,0 +1,93 @@
+{
+  "version": "demo-starter-1",
+  "models": [
+    {
+      "manufacturer": "Rice Lake",
+      "model": "RL20000I",
+      "type": "electronic",
+      "inputOhmRange": [
+        380,
+        390
+      ],
+      "outputOhmRange": [
+        347,
+        353
+      ],
+      "ratedOutputMvV": 3,
+      "source": "Rice Lake starter reference; original datasheet/revision must be verified",
+      "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Rice Lake",
+      "model": "RL20000SS",
+      "type": "electronic",
+      "inputOhmRange": [
+        375,
+        405
+      ],
+      "outputOhmRange": [
+        346.5,
+        353.5
+      ],
+      "ratedOutputMvV": 3,
+      "source": "Rice Lake starter reference; original datasheet/revision must be verified",
+      "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Rice Lake",
+      "model": "RL20000ST",
+      "type": "electronic",
+      "inputOhmRange": [
+        370,
+        490
+      ],
+      "outputOhmRange": [
+        346.5,
+        353.5
+      ],
+      "ratedOutputMvV": 3,
+      "source": "Rice Lake starter reference; original datasheet/revision must be verified",
+      "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Rice Lake",
+      "model": "RL35023S Coated",
+      "type": "electronic",
+      "inputOhmRange": [
+        343,
+        357
+      ],
+      "outputOhmRange": [
+        349,
+        355
+      ],
+      "ratedOutputMvV": 3,
+      "source": "Rice Lake starter reference; original datasheet/revision must be verified",
+      "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Emery-Winslow",
+      "model": "102S-5.0-M2",
+      "type": "hydraulic",
+      "gapInRange": null,
+      "source": "Model identification only; deck-down gap limits not verified",
+      "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Emery-Winslow",
+      "model": "136-10CH",
+      "type": "hydraulic",
+      "gapInRange": null,
+      "source": "Model identification only; deck-down gap limits not verified",
+      "approval": "pending Garber review"
+    },
+    {
+      "manufacturer": "Emery-Winslow",
+      "model": "136-20RB",
+      "type": "hydraulic",
+      "gapInRange": null,
+      "source": "Model identification only; deck-down gap limits not verified",
+      "approval": "pending Garber review"
+    }
+  ]
+}
