@@ -1,1 +1,324 @@
-[{"title": "100229.pdf", "publisher": "Fairbanks Scales;Jared Artus", "purpose": "Load cell specification / wiring", "status": "Referenced during development; verify edition and scope"}, {"title": "1365PC.PDF", "publisher": "Technical Support;Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "1365TM.PDF", "publisher": "Technical Support;Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "2026 PA MASTER CATALOG.pdf", "publisher": "Pennsylvania Scale Company;Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "2027_load_cell_guide.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Referenced during development; verify edition and scope"}, {"title": "B-72531-C-136-10CH-14.47sqin-Installation-on-Steel.pdf", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "completecatalog.pdf", "publisher": "marka;Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Emery Winslow BL-15 Hydraulic Fluid.pdf", "publisher": "Jared Artus", "purpose": "Hydraulic gauging", "status": "Document found; use in app not confirmed"}, {"title": "Espera Handbook.pdf", "publisher": "Jared Artus", "purpose": "Scale tolerance", "status": "Document found; use in app not confirmed"}, {"title": "Fairbanks FB2560 Terminal 1,  2 overview.docx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "fairbanks load cell reference.pdf", "publisher": "Fairbanks Scales;Jared Artus", "purpose": "Load cell specification / wiring", "status": "Referenced during development; verify edition and scope"}, {"title": "garber-load-cell-database_COTI-RiceLake-2027.json", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_Totalcomp_Catalog_Expanded 1.xlsx", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_Totalcomp_Catalog_Expanded.xlsx", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_Totalcomp_Manual_Review 1 1.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_Totalcomp_Manual_Review 1.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_Totalcomp_Manual_Review.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 1.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 1.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 2.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 3.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 4.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 5.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap.xlsx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Wiring_Lookup_Demo.html", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Garber_Wiring_Lookup_Demo_Expanded 2.html", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "IES Balance Handbook 2005.pdf", "publisher": "User;Jared Artus", "purpose": "Scale tolerance", "status": "Document found; use in app not confirmed"}, {"title": "lit_us_115215_loadcellwiringguide.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Load cell mount sign off.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Loadcell WD600 np.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "LoadCellsPARTS 1.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "LoadCellsPARTS 2.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "LoadCellsPARTS.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "m_22054_lc-wm_handbook_enus_reve.pdf", "publisher": "Rice Lake Weighing Systems;Jared Artus", "purpose": "Scale tolerance", "status": "Document found; use in app not confirmed"}, {"title": "manual-1.pdf", "publisher": "HP_Administrator;Jared Artus", "purpose": "Hydraulic gauging", "status": "Referenced during development; verify edition and scope"}, {"title": "Rice Lake 150-10-7 Digital Physician scale.pdf", "publisher": "Rice Lake Weighing Systems;Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Rice Lake 720i Scale.docx", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Rice Lake 920I.pdf", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Rice Lake Weighing Sales Leads (1).xlsx", "publisher": "Jared Artus;Ron Pfautz", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Rice Lake Weighing Sales Leads (2).xlsx", "publisher": "Jared Artus;James Myers", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Rice Lake Weighing Sales Leads.xlsx", "publisher": "Jared Artus;Ron Pfautz", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Sensortronics.pdf", "publisher": "Jared Artus", "purpose": "Technical reference / requires relevance review", "status": "Document found; use in app not confirmed"}, {"title": "Totalcomp Catalog 1.pdf", "publisher": "Rudolph;Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Totalcomp Catalog.pdf", "publisher": "Rudolph;Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}, {"title": "Weigh Belt Feeder Load cells.pdf", "publisher": "Jared Artus", "purpose": "Load cell specification / wiring", "status": "Document found; use in app not confirmed"}]
+[
+  {
+    "title": "100229.pdf",
+    "publisher": "Fairbanks Scales;Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Referenced during development; verify edition and scope",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "1365PC.PDF",
+    "publisher": "Technical Support;Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "1365TM.PDF",
+    "publisher": "Technical Support;Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "2026 PA MASTER CATALOG.pdf",
+    "publisher": "Pennsylvania Scale Company;Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "2027_load_cell_guide.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Referenced during development; verify edition and scope",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "B-72531-C-136-10CH-14.47sqin-Installation-on-Steel.pdf",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "completecatalog.pdf",
+    "publisher": "marka;Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Emery Winslow BL-15 Hydraulic Fluid.pdf",
+    "publisher": "Jared Artus",
+    "use": "Hydraulic gauging",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Espera Handbook.pdf",
+    "publisher": "Jared Artus",
+    "use": "Scale tolerance",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Fairbanks FB2560 Terminal 1,  2 overview.docx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "fairbanks load cell reference.pdf",
+    "publisher": "Fairbanks Scales;Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Referenced during development; verify edition and scope",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "garber-load-cell-database_COTI-RiceLake-2027.json",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_Totalcomp_Catalog_Expanded 1.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_Totalcomp_Catalog_Expanded.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_Totalcomp_Manual_Review 1 1.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_Totalcomp_Manual_Review 1.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_Totalcomp_Manual_Review.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 1.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 1.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 2.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 3.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 4.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2 5.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap 2.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Load_Cell_Database_With_136-10CH_Filling_Gap.xlsx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Wiring_Lookup_Demo.html",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Garber_Wiring_Lookup_Demo_Expanded 2.html",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "IES Balance Handbook 2005.pdf",
+    "publisher": "User;Jared Artus",
+    "use": "Scale tolerance",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "lit_us_115215_loadcellwiringguide.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Load cell mount sign off.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Loadcell WD600 np.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "LoadCellsPARTS 1.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "LoadCellsPARTS 2.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "LoadCellsPARTS.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "m_22054_lc-wm_handbook_enus_reve.pdf",
+    "publisher": "Rice Lake Weighing Systems;Jared Artus",
+    "use": "Scale tolerance",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "manual-1.pdf",
+    "publisher": "HP_Administrator;Jared Artus",
+    "use": "Hydraulic gauging",
+    "status": "Referenced during development; verify edition and scope",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Rice Lake 150-10-7 Digital Physician scale.pdf",
+    "publisher": "Rice Lake Weighing Systems;Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Rice Lake 720i Scale.docx",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Rice Lake 920I.pdf",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Rice Lake Weighing Sales Leads (1).xlsx",
+    "publisher": "Jared Artus;Ron Pfautz",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Rice Lake Weighing Sales Leads (2).xlsx",
+    "publisher": "Jared Artus;James Myers",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Rice Lake Weighing Sales Leads.xlsx",
+    "publisher": "Jared Artus;Ron Pfautz",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Sensortronics.pdf",
+    "publisher": "Jared Artus",
+    "use": "Technical reference / requires relevance review",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Totalcomp Catalog 1.pdf",
+    "publisher": "Rudolph;Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Totalcomp Catalog.pdf",
+    "publisher": "Rudolph;Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  },
+  {
+    "title": "Weigh Belt Feeder Load cells.pdf",
+    "publisher": "Jared Artus",
+    "use": "Load cell specification / wiring",
+    "status": "Document found; use in app not confirmed",
+    "note": "Located in Garber documents; presence does not prove app use"
+  }
+]

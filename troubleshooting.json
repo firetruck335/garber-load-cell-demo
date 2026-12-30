@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Scale Won't Zero",
+    "steps": [
+      "Verify the scale is completely empty.",
+      "Check for mechanical binding.",
+      "Verify the indicator is operating correctly.",
+      "Inspect the junction box and load cell wiring.",
+      "Check load cell excitation voltage.",
+      "Check individual load cell signal voltage with no load applied.",
+      "Investigate abnormal load cell readings."
+    ]
+  },
+  {
+    "title": "Weight Readings Drifting",
+    "steps": [
+      "Check for wind and vibration.",
+      "Inspect for water accumulation.",
+      "Check for significant temperature changes.",
+      "Inspect load cell cables for damage.",
+      "Inspect junction boxes for moisture and corrosion.",
+      "Measure excitation voltage.",
+      "Monitor individual load cell signal voltage.",
+      "Investigate insulation leakage.",
+      "Connect the indicator to a load cell simulator and check for a stable weight reading."
+    ]
+  },
+  {
+    "title": "Poor Repeatability",
+    "steps": [
+      "Perform a repeatability test.",
+      "Check for mechanical binding.",
+      "Inspect load cell mounting.",
+      "Inspect junction box connections.",
+      "Check load cell excitation voltage.",
+      "Check individual load cell signal voltage.",
+      "Perform additional electrical diagnostics when necessary."
+    ]
+  },
+  {
+    "title": "Incorrect Weight Readings",
+    "steps": [
+      "Verify the test weights.",
+      "Verify the indicator's weighing units.",
+      "Check indicator configuration.",
+      "Inspect for mechanical interference.",
+      "Inspect load cell mounting.",
+      "Check load cell excitation voltage.",
+      "Check load cell signal response.",
+      "Inspect junction box wiring and connections.",
+      "Verify calibration after correcting mechanical or electrical problems."
+    ]
+  },
+  {
+    "title": "Load Cell Electrical Problems",
+    "steps": [
+      "Identify the load cell.",
+      "Inspect the load cell cable.",
+      "Measure input resistance.",
+      "Measure output resistance.",
+      "Measure cross-bridge resistance at all four combinations.",
+      "Check excitation voltage.",
+      "Check signal voltage.",
+      "Perform the Garber zero-load signal test.",
+      "Review electrical diagnostic results."
+    ]
+  },
+  {
+    "title": "Junction Box and Wiring Problems",
+    "steps": [
+      "Inspect the junction box.",
+      "Inspect cable glands and seals.",
+      "Check terminal connections.",
+      "Verify load cell wiring.",
+      "Check excitation voltage.",
+      "Check load cell signal voltage.",
+      "Inspect load cell cables.",
+      "Isolate suspected load cell circuits.",
+      "Verify scale operation."
+    ]
+  },
+  {
+    "title": "Hydraulic Scale Problems",
+    "steps": [
+      "Look for visible hydraulic leaks.",
+      "Inspect the hydraulic system and scale for damage or interference.",
+      "Check the scale deck and load-cell seating.",
+      "Inspect hydraulic tubing, fittings, and connections.",
+      "Verify hydraulic fluid condition and system integrity.",
+      "Perform deck-down hydraulic cell gap measurements.",
+      "Measure at least two of three ports.",
+      "Compare readings with the selected model reference.",
+      "Investigate abnormalities and verify operation."
+    ]
+  },
+  {
+    "title": "Indicator Error Messages",
+    "steps": [
+      "Identify the indicator manufacturer and model.",
+      "Record the error message or code.",
+      "Consult the manufacturer's manual.",
+      "Verify the indicator power supply.",
+      "Inspect indicator wiring.",
+      "Check load cell excitation voltage.",
+      "Check load cell signal voltage.",
+      "Verify indicator configuration.",
+      "Check communication settings when applicable.",
+      "Record existing settings before performing a reset."
+    ]
+  },
+  {
+    "title": "Corner and Section Loading Problems",
+    "steps": [
+      "Identify the scale configuration.",
+      "Perform a corner or section loading test.",
+      "Check for mechanical binding.",
+      "Inspect load cell mounting.",
+      "Inspect junction box connections.",
+      "Compare individual load cell signals.",
+      "Inspect junction box trimming.",
+      "Verify the scale after corrective action."
+    ]
+  }
+]
