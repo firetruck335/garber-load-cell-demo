@@ -1,9 +1,1 @@
-GARBER METROLOGY TECHNICIAN APP - TEST BUILD
-
-Files: index.html (offline standalone app), database.json (master database export), credits.json (source candidates).
-
-Open index.html in a browser or upload index.html to GitHub Pages. The HTML embeds the same database.json content for offline access; updating database.json alone does NOT update the app. Regenerate the HTML after changes.
-
-CAUTION: This is not field-approved. Shared SharePoint records/authentication/synchronization are NOT implemented. Saved history uses browser localStorage; export it regularly. Source credits are candidates pending verification. Tolerance calculator is not enabled. Manufacturer electrical tolerance gaps remain unverified. Hydraulic gap ranges are Garber-provided and not manufacturer-certified.
-
-Garber zero-load screening: 0.000 to +0.600 mVDC inclusive, only individual cells without applied load.
+Garber Metrology tolerance-restored testing build. Open index.html in a browser. Scale Tolerance Lookup: NIST HB44 2027 Section 2.20 Table 6, maintenance and acceptance tolerances; class I, II, III, III L, IIII. Enter e and applied test load in matching units. This build is based on the locally available integrated app source, not the unavailable prior ZIP, so verify other screens before deployment. Shared SharePoint history is not implemented. The database is supplied as a separate JSON reference and is also embedded in the app. Not field-approved.
